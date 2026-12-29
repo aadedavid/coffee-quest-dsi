@@ -1,51 +1,50 @@
 # Coffee Quest
 
-Do primeiro coado ao palco do campeonato, com os gestos da bancada feitos na caneta. Jogo brasileiro de café para Nintendo DS e DSi.
+**English** · [Português](README.pt-BR.md)
 
-<img src="telas/jogando.gif" alt="Coffee Quest em funcionamento" width="256">
+Learn to make real coffee with a stylus, from your first pour-over to the championship stage. A Brazilian coffee game for Nintendo DS and DSi, free to download.
 
-**[Baixar a versão 0.7](https://github.com/aadedavid/coffee-quest-dsi/releases/latest)** · [Ver o vídeo](video.mp4)
+<img src="telas/jogando.gif" alt="Coffee Quest running" width="256">
+
+**[Download version 0.7](https://github.com/aadedavid/coffee-quest-dsi/releases/latest)** · [Watch the video](press/coffee-quest-trailer.mp4) · [Page on aadedavid.com](https://aadedavid.com/en/games/coffee-quest)
 
 | | | | |
 |---|---|---|---|
-| ![Tela 1](telas/tela-1.png) | ![Tela 2](telas/tela-2.png) | ![Tela 3](telas/tela-3.png) | ![Tela 4](telas/tela-4.png) |
+| ![Screenshot 1](telas/tela-1.png) | ![Screenshot 2](telas/tela-2.png) | ![Screenshot 3](telas/tela-3.png) | ![Screenshot 4](telas/tela-4.png) |
 
-- **Jornada:** primeiro café guiado e cinco mundos com dez fases.
-- **Espresso:** moer, distribuir, compactar e extrair para três clientes.
-- **Latte art:** vaporizar o leite e desenhar coração, tulipa e rosetta.
-- **Bancada livre:** 12 preparos, entre coados, imersão, moka, cezve e sifão.
-- **Volta ao mundo:** 30 países, 63 regiões e 24 variedades de café.
-- **Diário:** anote os cafés de verdade, com planilha no cartão.
+> The game is in Brazilian Portuguese. There is no English version yet. If you want one, say so in [Issues](https://github.com/aadedavid/coffee-quest-dsi/issues).
 
-A câmera e o microfone são opcionais. Som e foto ficam na memória e nunca são gravados.
+- **Journey:** a guided first coffee, then five worlds with ten stages.
+- **Espresso:** grind, distribute, tamp and pull shots for three customers.
+- **Latte art:** steam the milk and pour a heart, a tulip and a rosetta.
+- **Free bench:** 12 brewing methods, from pour-over and immersion to moka, cezve and siphon.
+- **Around the world:** 30 countries, 63 regions and 24 coffee varieties.
+- **Diary:** log the coffees you drink in real life, with a spreadsheet saved to the SD card.
 
-## Controles
-Caneta em tudo. No leite, só a caneta despeja de longe; com um botão da outra mão segurado, o bico chega perto e desenha. Sem caneta, as setas movem a mão e A toca.
+The camera and the microphone are optional. Sound and photos stay in memory and are never saved.
 
-| Botão | Ação |
+## Controls
+Everything works with the stylus. When pouring milk, the stylus alone pours from a distance; hold any button with your other hand to bring the spout closer and draw. Without a stylus, the D-pad moves the hand and A touches.
+
+| Button | Action |
 |---|---|
-| SELECT | Pausa, canhoto e modo sem relógio |
-| START por 2 segundos | Volta ao título |
-| START + SELECT por 2 segundos | Fecha o jogo |
+| SELECT | Pause, left-handed mode and untimed mode |
+| START for 2 seconds | Back to the title screen |
+| START + SELECT for 2 seconds | Close the game |
 
-O progresso fica em `coffeequest.sav`, na mesma pasta do jogo.
+Progress is saved in `coffeequest.sav`, in the same folder as the game.
 
-## Como abrir
-1. Baixe o arquivo `coffeequest.nds`.
-2. No console, copie para o cartão de memória e abra pelo cartucho ou pelo TWiLight Menu++. No computador, abra no emulador melonDS.
-3. Deu problema? Conte em [Issues](https://github.com/aadedavid/coffee-quest-dsi/issues), com o modelo do console e uma foto da tela.
+## How to run it
+1. Download `coffeequest.nds` from the [latest release](https://github.com/aadedavid/coffee-quest-dsi/releases/latest).
+2. On a console, copy it to the SD card and open it from a flashcard or TWiLight Menu++. On a computer, open it in the melonDS emulator.
+3. Something wrong? Tell us in [Issues](https://github.com/aadedavid/coffee-quest-dsi/issues), with your console model and a photo of the screen.
 
-As telas e o vídeo foram gravados em emulador. O vídeo tem som.
+Screenshots and video were recorded in an emulator.
 
-## Idioma
-O jogo está em português do Brasil. Precisa de uma versão em inglês? Fale com o desenvolvedor.
+## Credits
+**@aadedavid** ([GitHub](https://github.com/aadedavid), [aadedavid.com](https://aadedavid.com)) and **@mattnozome**. Made with help from AI (Claude, by Anthropic) for code, art and text.
 
-*This game is in Brazilian Portuguese. If you need an English version, please contact the developer at [aadedavid.com](https://aadedavid.com).*
+## License
+Free to download, play and share unmodified. It may not be sold. The source code is not published. Third-party components keep their own licenses, listed in [LICENCAS-DE-TERCEIROS.txt](LICENCAS-DE-TERCEIROS.txt).
 
-## Quem fez
-**@aadedavid** ([GitHub](https://github.com/aadedavid), [aadedavid.com](https://aadedavid.com)) e **@mattnozome**. Feito com ajuda de IA (Claude, da Anthropic) no código, na arte e nos textos.
-
-## Uso
-Grátis para baixar, jogar e compartilhar sem alterações. Não pode ser vendido. O código-fonte não está publicado. Os componentes de terceiros seguem as próprias licenças, em [LICENCAS-DE-TERCEIROS.txt](LICENCAS-DE-TERCEIROS.txt).
-
-Projeto independente, feito por fãs do console. Não tem ligação com a Nintendo.
+Independent project by fans of the console. Not affiliated with, endorsed by or sponsored by Nintendo.
